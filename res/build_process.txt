@@ -1,0 +1,4 @@
+Step 1 to install cx_Freeze (if not already installed)
+PS D:\Workspace\NextAns> pip install cx_Freeze
+
+python -m cx_Freeze next_ans_overlay.py --target-dir dist --icon=./res/icon.ico
